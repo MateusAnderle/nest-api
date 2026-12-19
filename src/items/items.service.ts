@@ -27,6 +27,6 @@ export class ItemsService {
   }
 
   async delete(id: string): Promise<Item | null> {
-    return await this.itemModel.findByIdAndDelete({ _id: id });
+    return this.itemModel.findByIdAndDelete({ _id: id });
   }
 }
